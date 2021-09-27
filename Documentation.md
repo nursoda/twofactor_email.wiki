@@ -1,3 +1,3 @@
-* for [users]()
-* for [admins]()
-* for [developers]()
+* for [user]()s
+* for [admin]()s
+* for [developer]()s
