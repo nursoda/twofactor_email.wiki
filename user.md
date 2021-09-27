@@ -1,0 +1,1 @@
+Documentation for users of the Nextcloud app "Two-Factor E-Mail"
