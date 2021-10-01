@@ -2,10 +2,12 @@
 
 * Unknown by maintainer: Are you – as "any GitHub user" – able to edit this wiki? (please notify me if you can't, it's the first time I try this wiki).
 
-Apart from documentation, help is also needed for localization (since I only speak german and english and very little french) – and for improving code quality and implementing new features (since I'm not a developer myself).
-
 ## ToDo
 
+* Improve code quality and implement new features – I'm not a developer but try my best
+* AFTER solving the issues, I'd like to add localization (currently, there's only german, and it's manual work)
+  - First step then would be to decide on which tool to use
+  - only after that start asking for volunteers to translate
 * Create new screenshots, probably after most of the issues are solved since they impact the visuals.
 
 ## Open questions
