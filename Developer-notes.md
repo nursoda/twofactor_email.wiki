@@ -2,19 +2,19 @@
 
 ## ToDo / Help appreciated
 
-* Move to proper CI environment, automating builds as far as possible, implement consistency checks
+* Move to proper CI environment, automating builds as much as possible, implement consistency checks
 * Develop module and UI tests – I have zero experience how to do that – But manual checking is tiring and error-prone
 * Improve code quality and implement new features – I'm not a developer but try my best
   - When verifying upon setup (in personal security settings), one has to enter the code. ATM, pressing "Enter" in the input field does not send the form. Is that to be expected or solvable? Using FORM elements or JS? Should this be issue/PR?
 * AFTER solving the issues, I'd like to add localization (currently, there's only german, and it's manual work)
   - First step then would be to decide on which tool to use
-  - only after that start asking for volunteers to translate
+  - Only after that start asking for volunteers to translate
 * Create new screenshots, probably after most of the issues are solved since they impact the visuals.
 
 ## Open questions
 
 * Shall the App NAME be localized?
-  - Pro: Easier to read for native speakers (whereas I doubt that there are may admins using NC that can't speak english)
+  - Pro: Easier to read for native speakers (whereas I doubt that there are may admins using NC that can't speak English)
   - Con: The app is then no longer listed next to it's companion apps such as "Two-Factor TOTP" or "Two-Factor U2F"
 * I adopted the login dialog style (no "Login button") to the challenge dialog. Shall there be a "Press Enter" hint?
 
@@ -24,7 +24,7 @@
   - I deducted these sizes from the store by measuring how big images are displayed:
     - Screenshot: 855x479 px
     - Thumbnail: 357x200 px
-    It seems to fit, but is it really not rezized? (Needs verification, either by looking into HTML code or by visual pixel-comparison)
+    It seems to fit, but is it really not resized? (Needs verification, either by looking into HTML code or by visual pixel-comparison)
   - Yet I noticed that the screenshot is cropped when displayed in a Nextcloud instance's /settings/apps/installed/twofactor_email (and seems to have a different size there, too.
 
   So, rather reduce size a bit (is it stretched then, or just centered?)?
