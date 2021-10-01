@@ -1,4 +1,4 @@
-### [Wiki](https://github.com/nursoda/twofactor_email/wiki/Home)
+### Wiki [Home](https://github.com/nursoda/twofactor_email/wiki/Home)
 
 * [User manual](https://github.com/nursoda/twofactor_email/wiki/user)
 * [Admin manual](https://github.com/nursoda/twofactor_email/wiki/admin)
