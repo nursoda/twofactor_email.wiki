@@ -1,7 +1,9 @@
 * Are you – as "any GitHub user" – able to edit this wiki? (please notify me if you can't, it's the first time I try this wiki).
 
-## ToDo
+## ToDo / Help appreciated
 
+* Move to proper CI environment, automating builds as far as possible, implement consistency checks
+* Develop module and UI tests – I have zero experience how to do that – But manual checking is tiring and error-prone
 * Improve code quality and implement new features – I'm not a developer but try my best
   - When verifying upon setup (in personal security settings), one has to enter the code. ATM, pressing "Enter" in the input field does not send the form. Is that to be expected or solvable? Using FORM elements or JS? Should this be issue/PR?
 * AFTER solving the issues, I'd like to add localization (currently, there's only german, and it's manual work)
