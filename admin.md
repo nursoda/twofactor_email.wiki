@@ -1,6 +1,5 @@
-# Documentation for admins
+# Admin manual
+
+This is an app to be installed on a Nextcloud Server. This app allows users to set up email as a second factor for web logins. It requires that an email address is set in personal settings. It currently cannot be used on first login when two-factor authentication is enforced (not implemented yet).
 
 Further documentation does not exist yet. You could help writing some?
-
-* As GitHub user you may just edit this wiki (please notify me if you can't, it's the first time I try this wiki).
-* Else, please send your writeup/modifications to twofactor_email at seyfarth dot de.
