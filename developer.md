@@ -7,6 +7,10 @@ Further documentation does not exist yet. You could help writing some?
 
 Apart from documentation, help is also needed for localization (since I only speak german and english and very little french) – and for improving code quality and implementing new features (since I'm not a developer myself).
 
+## ToDo
+
+* Create new screenshots, probably after most of the issues are solved since they impact the visuals.
+
 ## Open questions
 
 * Shall the App NAME be localized?
