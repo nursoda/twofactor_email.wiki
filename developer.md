@@ -1,9 +1,6 @@
-# Documentation for developers
+# Developer notes
 
-Further documentation does not exist yet. You could help writing some?
-
-* As GitHub user you may just edit this wiki (please notify me if you can't, it's the first time I try this wiki).
-* Else, please send your writeup/modifications to twofactor_email at seyfarth dot de.
+* Unknown by maintainer: Are you – as "any GitHub user" – able to edit this wiki? (please notify me if you can't, it's the first time I try this wiki).
 
 Apart from documentation, help is also needed for localization (since I only speak german and english and very little french) – and for improving code quality and implementing new features (since I'm not a developer myself).
 
