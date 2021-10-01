@@ -1,5 +1,5 @@
 ### [Documentation](https://github.com/nursoda/twofactor_email/wiki/Home)
 
-* for [user](https://github.com/nursoda/twofactor_email/wiki/user)s
-* for [admin](https://github.com/nursoda/twofactor_email/wiki/admin)s
-* for [developer](https://github.com/nursoda/twofactor_email/wiki/developer)s
+* [user](https://github.com/nursoda/twofactor_email/wiki/user) manual
+* [admin](https://github.com/nursoda/twofactor_email/wiki/admin) manual
+* [developer](https://github.com/nursoda/twofactor_email/wiki/developer) notes
