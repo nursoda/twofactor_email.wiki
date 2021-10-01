@@ -1,5 +1,3 @@
-# Developer notes
-
 * Are you – as "any GitHub user" – able to edit this wiki? (please notify me if you can't, it's the first time I try this wiki).
 
 ## ToDo
