@@ -6,7 +6,7 @@
 * Develop module and UI tests – I have zero experience how to do that – But manual checking is tiring and error-prone
 * Improve code quality and implement new features – I'm not a developer but try my best
 * Fields of improvement I see
-  - When verifying upon setup (in personal security settings), one has to enter the code. ATM, pressing "Enter" in the input field does not send the form. Is that to be expected or solvable? Using FORM elements or JS? Should this be issue/PR? This was (and with #289 probably will be) the same issue for the main authentication form.
+  - When verifying upon setup (in personal security settings), one has to enter the code. ATM, pressing "Enter" in the input field does not send the form. Is that to be expected or solvable? Using FORM elements or JS? Should this be issue/PR? This was (and with #262 probably will be) the same issue for the main authentication form.
   - The state machine logic is dispersed in separate files. It may be refactured to have it in one place only. While doing this, namespace could be enhanced (clearification and cleanup). Note to self: Make use the state return values, don't set them separately.
   - Improve exception handling (for all the App's namespace calls). Currently, there's "only" expected (functional) exceptions; runtime exceptions should be handled gracefully aswell. Note to self: Introduce "RuntimeException"?
 * AFTER solving the issues, I'd like to add localization (currently, there's only german, and it's manual work)
@@ -19,7 +19,7 @@
 * Shall the App NAME be localized?
   - Pro: Easier to read for native speakers (whereas I doubt that there are may admins using NC that can't speak English)
   - Con: The app is then no longer listed next to it's companion apps such as "Two-Factor TOTP" or "Two-Factor U2F"
-* I adopted the login dialog style (no "Login button") to the challenge dialog. Shall there be a "Press Enter" hint? #289 stongly indicates that users do expect even a button…further discussion in that issue.
+* I adopted the login dialog style (no "Login button") to the challenge dialog. Shall there be a "Press Enter" hint? #262 stongly indicates that users do expect even a button…further discussion in that issue.
 
 ## Notes
 
