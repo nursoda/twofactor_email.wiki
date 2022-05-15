@@ -1,18 +1,29 @@
 * Are you – as "any GitHub user" – able to edit this wiki? (please notify me if you can't, it's the first time I try this wiki).
+* I'm not a developer but try my best. Please advise how to do things better or even contribute (ideally via PR, but I'm grateful to anything that helps).
 
 ## ToDo / Help appreciated
 
-* Move to proper CI environment, automating builds as much as possible, implement consistency checks
-* Develop module and UI tests – I have zero experience how to do that – But manual checking is tiring and error-prone
-* Improve code quality and implement new features – I'm not a developer but try my best
+* Software engineering, code quality, naming conventions
+  - Development environment: Move to proper CI environment, automating builds as much as possible, implement consistency checks
+  - Develop module and UI tests – I have zero experience how to do that – But manual checking is tiring and error-prone
+  - Improve code quality; honor dependency injection / composition root: e.g. constructor in PR-345/Provider/Email.php should inject AtLoginProvider instead of its parameters
+  - Avoid SRP (single responsibility principle) violations, such as the use of occonfig in PR-345/Provider/AtLoginProvider.php? Split Provider/Email.php due to it's internal complexity / many use cases, see SRP?
+  - Naming conventions: Improve consistency (use of "_", "-" and CamelCase; similar naming of corresponding files, distinguishable filenames (Service/Email → Service/EmailService and Provider/Email → Provider/EmailProvider)?
+  - What exactly is a Provider and what is a Service? When to use which? Do present files correspond to that?
+
 * Fields of improvement I see
-  - When verifying upon setup (in personal security settings), one has to enter the code. ATM, pressing "Enter" in the input field does not send the form. Is that to be expected or solvable? Using FORM elements or JS? Should this be issue/PR? This was (and with #262 probably will be) the same issue for the main authentication form.
-  - The state machine logic is dispersed in separate files. It may be refactured to have it in one place only. While doing this, namespace could be enhanced (clearification and cleanup). Note to self: Make use the state return values, don't set them separately.
+  - Currently different 2FA apps differ in the way they make sure that the setting is usable for the user prior to enabling it: While twofactor_notification (NC App) may just be activated (whithout checking that the notification arrives at the user's 2FA device), twofactor_totp, twofactor_webauthn and twofactor_email have an additional INTERNAL state that requires a user to prove that she/he can use it. While this reduces support calls, it also requires the user to do additional steps. It may be discussed whether this verification might be omitted.
+  - The state machine logic is dispersed in separate files. It may be refactured to have it in one place only. While doing this, namespace could be enhanced (clearification and cleanup). Note to self: Use the return values, don't set them separately.
   - Improve exception handling (for all the App's namespace calls). Currently, there's "only" expected (functional) exceptions; runtime exceptions should be handled gracefully aswell. Note to self: Introduce "RuntimeException"?
+
 * AFTER solving the issues, I'd like to add localization (currently, there's only german, and it's manual work)
   - First step then would be to decide on which tool to use
   - Only after that start asking for volunteers to translate
-* Create new screenshots, probably after most of the issues are solved since they impact the visuals.
+  - PR-345/AtLoginProvider/$mySecret should not be part of the constructor but be computed/persisted using a service when needed. As it is, I'm unclear what would happen if, say TOTP and Email 2FA apps are active, 2FA is enforced, a new user logs in for the first time, that user chooses TOTP. Would twofactor_email compute/persist a verification code in the database?
+
+* Independently, DEPRECATED code should be replaced, e.g. `ILogger` → PSR-3 Logger `\Psr\Log\LoggerInterface`
+
+
 
 ## Open questions
 
