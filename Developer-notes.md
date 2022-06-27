@@ -1,10 +1,10 @@
 * Hi, I'm Olav, and who are you? Let me know what brought you here! Use any of the [contact details given on my website](https://privat.seyfarth.de/olav/).
-* I currently maintain this app (originally created by [Roeland](https://github.com/rullzer)) and hence this GitHub repo. I once studied computer science, but I never was a developer. I'm more a generalist focussed on security and privacy. Please advise if you know better how to do dev things here or in the app, or even contribute (ideally via PR, but I'm grateful to anything that helps).
+* I currently maintain this app (originally created by [Roeland](https://github.com/rullzer)) and hence this GitHub repo. I once studied computer science, but I never was a developer. I'm more a generalist focussed on security and privacy. Please advise if you know better how to do dev things here or in the app, or even contribute (ideally via [pull request](https://github.com/nursoda/twofactor_email/pulls), but I'm grateful to anything that helps).
 * BTW: Are you – as "any GitHub user" – able to edit this wiki? (please notify me if you can't, it's the first time I try this wiki).
 
 ## ToDo / Help appreciated
 
-* Translation/Localization of the app: For a long time, the app was available in German and English only. Recently, I received some first translations. It's easy, and while it's the easiest way for me to receive them as [PR](https://github.com/nursoda/twofactor_email/pulls), I also accept them as plain text file e.g. by email. Just contact me :)
+* Translation/Localization of the app: For a long time, the app was available in German and English only. Recently, I received some first translations. It's easy, and while it's the easiest way for me to receive them as PR, I also accept them as plain text file e.g. by email. Just contact me :)
 * Software engineering, code quality, naming conventions
   - Development environment: Move to proper CI environment, automating builds as much as possible, implement consistency checks
   - Develop module and UI tests – I have zero experience how to do that – But manual checking is tiring and error-prone
