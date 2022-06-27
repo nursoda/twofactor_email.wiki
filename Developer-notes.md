@@ -4,7 +4,7 @@
 
 ## ToDo / Help appreciated
 
-* Translation/Localization of the app: For a long time, the app was available in German and English only. Recently, I received some first translations. It's easy, and while it's the easiest way for me to receive them as PR, I also accept them as plain text file e.g. by email. Just contact me :)
+* Translation/Localization of the app: For a long time, the app was available in German and English only. Recently, I received some first translations. It's easy, and while it's the easiest way for me to receive them as [PR](https://github.com/nursoda/twofactor_email/pulls), I also accept them as plain text file e.g. by email. Just contact me :)
 * Software engineering, code quality, naming conventions
   - Development environment: Move to proper CI environment, automating builds as much as possible, implement consistency checks
   - Develop module and UI tests – I have zero experience how to do that – But manual checking is tiring and error-prone
